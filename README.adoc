@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -35,6 +36,15 @@ A sleek, cross-platform desktop application for browsing and searching your loca
 link:https://dlang-supplemental.github.io/docs[Explore the docs] ·
 link:https://github.com/dlang-supplemental/vibe-search-desktop/issues[Report Bug]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 Unlike standard gallery apps, this allows you to search for "what's in the photo" rather than just filenames.
 
