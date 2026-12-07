@@ -15,7 +15,7 @@
 			"path": "../dui"
 		},
 		"glfw-d": "~>1.1.2",
-		"tgc": "~>0.1.1",
+		"tgc": "~>0.2.0",
 		"vibe-search-core": {
 			"path": "../vibe-search-core"
 		}
